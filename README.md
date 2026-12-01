@@ -1,1 +1,7 @@
-# pos-disciplina-12-carreira-e-entrevistas-para-engenheiros-de-ia-aplicada
+# Pós Disciplina 12 - Carreira e Entrevistas para Engenheiros de IA Aplicada
+
+## Introdução
+Pendente...
+
+## Módulos
+Pendente...
